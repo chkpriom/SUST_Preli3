@@ -1,0 +1,33 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+_pycache_/
+*.py[cod]
+*.pyo
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Temp files
+tmp_body.json
+t.json
+
+# Puku
+.puku/
+
+# Part folders (originals, now merged to root)
+part2/
+part3/
+test cases provided in hackhathon/

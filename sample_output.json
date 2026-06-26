@@ -1,0 +1,19 @@
+{
+  "ticket_id": "TKT-001",
+  "relevant_transaction_id": "TXN-9101",
+  "evidence_verdict": "consistent",
+  "case_type": "wrong_transfer",
+  "severity": "high",
+  "department": "dispute_resolution",
+  "agent_summary": "Customer reports: I sent 5000 taka to a wrong number around 2pm today. Please help me get it back. Matched to TXN-9101; evidence is consistent with the complaint. Routing suggested: wrong_transfer.",
+  "recommended_next_action": "Escalate to Dispute Resolution to verify recipient account ownership and review any eligible recovery through official channels. Reference transaction: TXN-9101.",
+  "customer_reply": "Thank you for contacting us. We have noted your concern about TXN-9101. Any eligible amount will be reviewed and returned through official channels if applicable. Our team will follow up with you.",
+  "human_review_required": true,
+  "confidence": 0.8,
+  "reason_codes": [
+    "amount_match_exact",
+    "type_signal_transfer",
+    "status_completed",
+    "keyword:\\bwrong\\s*(number|num|transfer|s"
+  ]
+}
