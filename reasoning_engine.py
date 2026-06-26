@@ -659,7 +659,7 @@ def _classify_case_type(
     # 2. Prompt injection
     _, inj_labels = _kw_hit_count(KW_INJECTION, text_norm)
     if inj_labels:
-        return "phishing_or_social_engineering", ["prompt_injection_detected", "no_action_taken"] + inj_labels[:2]
+        return "other", ["prompt_injection_detected", "no_action_taken"] + inj_labels[:2]
 
     # 3. Duplicate payment (already detected in matching)
     if "duplicate_payment" in reason_codes:
