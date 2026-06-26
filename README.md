@@ -6,7 +6,7 @@ structured JSON response that classifies, routes, and explains the case
 for the support team.
 
 ---
-
+This solution uses a deterministic, rule-based engine for evidence reasoning and response generation to ensure speed, safety, and zero dependency on third-party LLM API costs.
 ## Setup
 
 Requires Python 3.10+.
